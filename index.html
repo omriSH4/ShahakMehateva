@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>שחק מהטבע - שירותי הדברה</title>
+  
+  <style>
+    /* הגדרות כלליות ורקע לכל הדף (ברירת מחדל - למחשבים) */
+    body {
+      margin: 0;
+      font-family: Heebo, Arial, sans-serif;
+      background-image: url('merass.PNG'); 
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      background-attachment: fixed;
+      color: #222; 
+    }
+    
+    .content-wrapper {
+        max-width: 1200px; 
+        margin: 0 auto; 
+        padding: 0 15px; 
+    }
+
+    header {
+      background: #3a7f4b;
+      padding: 20px;
+      text-align: center;
+      color: white;
+      border-bottom: 2px solid white; 
+    }
+
+    .header-license {
+        margin-top: 10px;
+        font-size: 16px;
+        font-weight: normal;
+        opacity: 0.9;
+    }
+
+    .hero {
+      background-image: url('background0.1.JPEG'); /* תמונת מחשב */
+      height: 400px;
+      background-size: cover;
+      background-position: top center; 
+      display: flex;
+      align-items: flex-start; 
+      justify-content: center;
+      color: white;
+      font-size: 36px;
+      font-weight: 700;
+      text-shadow: 0 0 10px rgba(0,0,0,0.6); 
+      padding: 50px 20px 0; 
+      text-align: center;
+      position: relative; 
+      z-index: 1;
+       /* קווי הפרדה גלובליים ל-Hero */
+      border-top: 2px solid white; 
+      border-bottom: 2px solid white;
+    }
+    
+    .section {
+      padding: 40px 20px;
+      max-width: 500px;
+      margin: auto;
+      background: white; 
+      margin-top: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+    }
+    
+    h2 {
+      margin-top: 0;
+      color: #3a7f4b;
+    }
+    .services ul {
+      list-style: none;
+      padding: 0;
+    }
+    .services li {
+      padding: 10px 0;
+      border-bottom: 1px solid #eee;
+    }
+    .cta {
+      text-align: center;
+      margin-top: 20px;
+    }
+    .cta a {
+      background: #3a7f4b;
+      color: white;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 18px;
+      display: inline-block;
+      width: auto; 
+    }
+    
+    footer {
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+      background: #3a7f4b;
+      color: white;
+      border-top: 2px solid white;
+    }
+
+    /* --- התאמות רספונסיביות ספציפיות לטלפון (מסך קטן מ-600px) --- */
+    @media (max-width: 600px) {
+        .hero {
+            /* תמונת נייד (זכור לשנות את השם לקובץ שלך אם צריך) */
+             background-image: url('background_mobile.PNG'), url('merass.PNG');
+background-size: contain, cover
+            height: 200px; 
+            background-position: center, center; 
+ background-repeat: no-repeat, no-repeat;
+   background-size: contain;
+            /* אין צורך לחזור על הגדרות ה-border-top/bottom כי הן כבר קיימות למעלה */
+        }
+        
+        .section {
+            padding: 20px 15px;
+            margin-top: 15px;
+            border-radius: 0;
+            max-width: none; 
+        }
+        
+        .hero {
+            font-size: 24px; 
+            padding: 30px 15px 0; 
+        }
+        
+        .cta a {
+           width: 90%; 
+        }
+    }
+  </style>
+</head>
+<body>
+  <div class="content-wrapper">
+    <header>
+      <h1>שחק מהטבע</h1>
+      <p class="header-license">
+        מספר רישיון: <strong>3588</strong>
+      </p>
+    </header>
+
+    <div class="hero">
+      בטיחות, איכות ושירות בלי פשרות
+    </div>
+
+    <div class="section services">
+      <h2>השירותים שלנו</h2>
+      <ul>
+        <li>הדברת נמלים ותיקנים</li>
+        <li>טיפול בקיני צרעות</li>
+        <li>לכידת מכרסמים</li>
+        <li>טיפול בפרעושים וקרציות</li>
+        <li>חיטוי וניקוי מקצועי</li>
+      </ul>
+    </div>
+
+    <div class="section cta">
+      <h2>רוצה להזמין הדברה?</h2>
+      <p>נשמח לעזור בכל שאלה או בעיה.</p>
+      <a href="tel:0542396273">לחץ להתקשר אלינו</a>
+     <p> <strong>Shahakmehateva@gmail.com</strong></p>
+    </div>
+  </div> 
+
+  <footer>
+    <div class="content-wrapper">
+        © 2025 שחק מהטבע - כל הזכויות שמורות
+    </div>
+  </footer>
+</body>
+</html>
